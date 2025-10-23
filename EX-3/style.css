@@ -1,0 +1,20 @@
+/* TODO */
+body{
+    width: fit-content;
+    height: 100vh;
+    margin: auto;
+    place-content: center;
+}
+button{
+    color:white;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 20px;
+    background-color: pink;
+    border-radius: 20px;
+    border: 3px rgb(168, 0, 109) solid;
+}
+button:hover{
+    border: 3px rgb(100, 4, 57) solid;
+    background-color: rgb(159, 6, 88);
+}
